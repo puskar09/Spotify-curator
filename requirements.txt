@@ -1,0 +1,10 @@
+fastapi>=0.100.0
+uvicorn>=0.23.0
+spotipy>=2.23.0
+twilio>=8.0.0
+langchain>=0.1.0
+langchain-anthropic>=0.1.0
+langchain-google-genai>=0.1.0
+python-dotenv>=1.0.0
+sqlalchemy>=2.0.0
+apscheduler>=3.10.1
